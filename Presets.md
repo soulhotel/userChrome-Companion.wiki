@@ -20,7 +20,7 @@
 
 > 🛈 As long as you follow the format example below, you can add as many options, folders, or presets as you want.
 
-Example: [this file](https://github.com/soulhotel/userChrome-Companion/blob/c7d816ffffa1f386ae0999ef9079b9374fdfbe0d/presets/preset-example#L1-L4) contains:
+Example: [this file](https://github.com/soulhotel/userChrome-Companion/blob/09d05e8c52f4a87e3f297348495ac1f00de1fb0c/presets/preset-example#L1-L4) contains:
 ```
 🌀 an example option
 Folder: An Example Folder
