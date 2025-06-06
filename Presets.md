@@ -46,7 +46,8 @@ Folder: An Example Folder
 
 1. Importing is very simple. Import a URL or a File that has formatted options. Then add them with *`Add to Options`* or *`Overwrite Options`*
 
-img or gif
+
+![preseturl](https://github.com/user-attachments/assets/f4a4129e-88c2-4e65-8c64-68a1f30a12e9)
 
 2. Exporting is very simple. Pressing Export Options will give you the option of Exporting your settings to the Text Area (for you to copy/paste) or to a `.txt` file (for you to save/share)
 
