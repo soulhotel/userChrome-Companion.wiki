@@ -13,13 +13,13 @@
 - Or it turns all options that were previously on, and turns them all on.
 - The *`Toggle All`* button in Preset Settings does the same thing.
 
-> 🛈 *This is all managed via a <ins>recently Toggled</ins> and <ins>currently Toggled list</ins>*.
+> 🛈 *This is all managed via a <ins>recently Toggled</ins> and <ins>currently Toggled</ins> list*.
 
 img or gif
 
 # Importing and Exporting Toggles
 
-> 🛈 *You can manually type in Toggle States to the Text Area then use `Import Toggles` to set/save them to your <ins>currently Toggled list</ins>. Importing/Exporting `Toggles` are carefully handled **separately** from importing/exporting `Options`. This is to limit potential errors.*
+> 🛈 *You can manually type in Toggle States to the Text Area then use `Import Toggles` to set/save them to your <ins>currently Toggled</ins> list. Importing/Exporting `Toggles` are carefully handled **separately** from importing/exporting `Options`. This is to limit potential errors.*
 
 1. *`Import Toggles`* will prompt you, to Import from the `Text Area` or via a `📂 ... 🌐` (file or URL)
     - `Text Area` will read and parse the Text Area for options that should be toggled on (setting them on and saving the states)
