@@ -23,19 +23,19 @@
 Example: [this file](https://github.com/soulhotel/userChrome-Companion/blob/09d05e8c52f4a87e3f297348495ac1f00de1fb0c/presets/preset-example#L1-L4) contains:
 ```
 🌀 an example option
-Folder: An Example Folder
-  🌀 with an option inside of it
-  🌀 notice how options inside of folders are indented?
+An Example Folder:
+  1️⃣ with an option inside of it
+  2️⃣ notice how options inside of folders are indented?
+  3️⃣ white spaces after folders represent nested options.
 ```
 
 1. Options should start as the `option`, then a `space`, then a `description` of the option
    - `(option)(space)(description)` becomes
    - `(🌀)( )(an example option)` becomes
    - `🌀 an example option`
-2. Folders should start as a declaration, then the Folders name
-   - `Folder: Folders name` becomes
-   - `Folder: An Example Folder` becomes
-   - `An Example Folder` this is a folder
+2. Folders are declared with a `:` (colon).
+   - `Autohiding:` becomes
+   - `Autohiding`
 3. The options inside of a folder are recognized by indentation (white space)
 
 > 🛈 You are not limited by order. You can add options first, then folders with options, then more options, or just options, just 1, etc.
