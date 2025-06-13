@@ -2,7 +2,7 @@
 
 You can customize the look/UI of userChrome Companion via the `Sidebar CSS` section in Settings. All of the main aesthetics of the Sidebar (backgrounds, text, borders, spacing) are preparsed through the use of variables and differences in dark or light mode. Those are presented to you right here. And by changing a variables value like sidebar background color (--uc-sb-background) to red, the sidebar will now be red as you requested.
 
-All Sidebar CSS is in reference to CSS/[sidebar.css](https://github.com/soulhotel/userChrome-Companion/blob/main/sidebar.css).
+All Sidebar CSS is in reference to css/[sidebar.css](https://github.com/soulhotel/userChrome-Companion/blob/main/css/sidebar.css).
 
 https://github.com/user-attachments/assets/0a73f28b-ff07-435f-8b0d-46bf5b3da564
 
