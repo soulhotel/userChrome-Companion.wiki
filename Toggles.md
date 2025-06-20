@@ -8,9 +8,9 @@
 
 # The *`Toggle userChrome`* Button
 
-- The *`Toggle userChrome`* Button at the top of the option's list does one thing.
+- The *`Toggle userChrome`* Button at the top of the option's list has one task.
 - It looks for all options that are currently on, and turns them all off.
-- Or it turns all options that were previously on, and turns them all on.
+- It remembers all options that were previously on, and turns them all on.
 - The *`Toggle All`* button in Preset Settings does the same thing.
 
 > 🛈 *This is all managed via a <ins>recently Toggled</ins> and <ins>currently Toggled</ins> list*.
