@@ -15,15 +15,15 @@
 
 # F.A.Q.
 
-### How does this question look?
+#### How does this question look?
 
 - Looks fine to me.
 
-### And this one?
+#### And this one?
 
 - Looks fine to me.
 
-### Okay, what about this one?
+#### Okay, what about this one?
 
 - . . . . . Looks fine to me.
 
