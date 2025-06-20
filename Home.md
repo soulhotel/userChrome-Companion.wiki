@@ -5,7 +5,13 @@
 >
 > Otherwise, browse the Wiki pages in the Sidebar to your right. ➡️
 
-...
+# Index
+
+- [Creating Styles and Options](https://github.com/soulhotel/userChrome-Companion/wiki/Creating-Styles-and-Options)
+- [Presets](https://github.com/soulhotel/userChrome-Companion/wiki/Presets)
+- [Sidebar CSS](https://github.com/soulhotel/userChrome-Companion/wiki/Sidebar-CSS)
+- [Toggles](https://github.com/soulhotel/userChrome-Companion/wiki/Toggles)
+
 
 # F.A.Q.
 
