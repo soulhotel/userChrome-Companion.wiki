@@ -1,6 +1,6 @@
 # How Toggling Options work
 
-> 🛈 When a option is toggled `ON` (like: `🌀 an example option`) , the options character (`🌀`) is added `+1` to the Firefox Window Title. And any userChrome style(s) that apply to the character (`🌀`) will be applied to Firefox. Note: the toggled "character" can be anything from an emoji, to numbers, to plain text characters.
+> 🛈 When an option is toggled `ON` (like: `🌀 an example option`) , the options character (`🌀`) is added `+1` to the Firefox Window Title. And any userChrome style(s) that apply to the character (`🌀`) will be applied to Firefox. Note: the toggled "character" can be anything from an emoji, to numbers, to plain text characters.
 
 - You can toggle an option on by double clicking it.
 - When an option is on you will see a visual ON indicator attached to it.
