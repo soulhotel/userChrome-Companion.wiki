@@ -1,4 +1,4 @@
-# Creating Styles with userChrome Companion
+# How Styles & Options Work
 
 First, let's talk about how userChrome Companion works. Assuming you already know what userChrome & CSS are..
 
@@ -9,6 +9,8 @@ Now let's say you have an option in userChrome Companion, like: `🐱 cat mode` 
 
 - `New Tab` in the Window Title becomes,
 - `🐱 New Tab` or `🐱 🐶 New Tab`
+
+# Combining Styles with Options
 
 In your userChrome CSS, you can apply styles for these options, like:
 
